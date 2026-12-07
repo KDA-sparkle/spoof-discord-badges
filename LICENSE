@@ -1,6 +1,5 @@
 MIT License
 
-Copyright (c) 2026 Revere Group
 Copyright (c) 2026 vanta rebuild
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -20,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The executable_fingerprint generator in spoofer.py is derived from work by
-dolfies (https://gist.github.com/dolfies/d442777ab8354e18c1a3827e27f85c3a),
-MIT licensed.
