@@ -46,10 +46,13 @@ Place `spoofer.py` dans un dossier dédié, puis :
 
 ```powershell
 cd chemin\vers\spoof-discord-badges
+copy science_state.example.json science_state.json
 python spoofer.py --ui
 ```
 
-Le catalogue `data/games.json` se télécharge au premier lancement.
+`science_state.json` est ignoré par git (il contiendra ton token) : copie le modèle
+`science_state.example.json` une fois avant le premier lancement. Le catalogue
+`data/games.json` se télécharge au premier lancement.
 
 ### Utilisation
 
@@ -143,10 +146,13 @@ Drop `spoofer.py` into a dedicated folder, then:
 
 ```powershell
 cd path\to\spoof-discord-badges
+copy science_state.example.json science_state.json
 python spoofer.py --ui
 ```
 
-The `data/games.json` catalogue downloads itself on first launch.
+`science_state.json` is git-ignored (it will hold your token): copy the
+`science_state.example.json` template once before the first launch. The
+`data/games.json` catalogue downloads itself on first launch.
 
 ### Usage
 
