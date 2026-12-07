@@ -111,6 +111,12 @@ Le panneau de droite est un miroir du compte : il se remplit tout seul une fois 
 
 MIT — voir [LICENSE](LICENSE).
 
+### Crédits
+
+Basé sur le travail de [ChickenWingAndMacoroni/spoof-discord-badges](https://github.com/ChickenWingAndMacoroni/spoof-discord-badges)
+(« vanta rebuild »), lui-même dérivé de l'outil original de Revere Group. Le générateur
+d'empreinte reprend le code de dolfies. Merci à eux.
+
 ---
 
 ## 🇬🇧 English
@@ -210,3 +216,9 @@ The right-hand panel mirrors the account and fills itself once a token is saved.
 ### License
 
 MIT — see [LICENSE](LICENSE).
+
+### Credits
+
+Based on the work of [ChickenWingAndMacoroni/spoof-discord-badges](https://github.com/ChickenWingAndMacoroni/spoof-discord-badges)
+("vanta rebuild"), itself derived from the original Revere Group tool. The fingerprint
+generator reuses dolfies' code. Thanks to them.
