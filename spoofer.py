@@ -1,9 +1,3 @@
----
-
-### `spoofer.py`
-
-```python
-#!/usr/bin/env python3
 """
 discord badge spoofer — vanta rebuild.
 
